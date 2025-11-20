@@ -118,5 +118,5 @@ class GroupsRepositoryImpl implements GroupsRepository {
 }
 
 class GroupsFailure extends Failure {
-  GroupsFailure(String message) : super(message);
+  const GroupsFailure(super.message);
 }

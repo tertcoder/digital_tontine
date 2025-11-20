@@ -143,7 +143,7 @@ class _ContributionScreenState extends State<ContributionScreen> {
                     ),
                     const SizedBox(height: 8),
                     DropdownButtonFormField<String>(
-                      value: _selectedGroup,
+                      initialValue: _selectedGroup,
                       decoration: InputDecoration(
                         prefixIcon: const Icon(Icons.group),
                         border: OutlineInputBorder(
@@ -270,7 +270,7 @@ class _ContributionScreenState extends State<ContributionScreen> {
                     ),
                     const SizedBox(height: 8),
                     DropdownButtonFormField<String>(
-                      value: _selectedPaymentMethod,
+                      initialValue: _selectedPaymentMethod,
                       decoration: InputDecoration(
                         prefixIcon: const Icon(Icons.payment),
                         border: OutlineInputBorder(

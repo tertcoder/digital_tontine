@@ -11,7 +11,6 @@ import 'features/auth/presentation/pages/register_screen.dart';
 import 'features/auth/presentation/pages/profile_screen.dart';
 import 'features/groups/presentation/bloc/groups_bloc.dart';
 import 'features/groups/presentation/pages/groups_list_screen.dart';
-import 'features/groups/presentation/pages/group_details_screen.dart';
 import 'features/groups/presentation/pages/create_group_screen.dart';
 import 'features/savings/presentation/bloc/savings_bloc.dart';
 import 'features/savings/presentation/pages/savings_dashboard_screen.dart';
@@ -20,7 +19,6 @@ import 'features/savings/presentation/pages/contribution_history_screen.dart';
 import 'features/loans/presentation/bloc/loans_bloc.dart';
 import 'features/loans/presentation/pages/loans_dashboard_screen.dart';
 import 'features/loans/presentation/pages/loan_request_screen.dart';
-import 'features/loans/presentation/pages/loan_details_screen.dart';
 import 'main_screen.dart';
 import 'dashboard_screen.dart';
 

@@ -3,7 +3,6 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/widgets/loading_indicator.dart';
 import '../../../../core/widgets/empty_state.dart';
-import '../../../../core/widgets/transaction_tile.dart';
 import '../../../../core/widgets/status_badge.dart';
 import '../bloc/savings_bloc.dart';
 import '../../domain/entities/contribution.dart';

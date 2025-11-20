@@ -101,5 +101,5 @@ class LoansRepositoryImpl implements LoansRepository {
 }
 
 class LoansFailure extends Failure {
-  LoansFailure(String message) : super(message);
+  const LoansFailure(super.message);
 }

@@ -1,9 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../../core/theme/app_colors.dart';
-import '../../../../core/widgets/custom_button.dart';
 import '../../../../core/widgets/member_avatar.dart';
 import '../../../../core/widgets/status_badge.dart';
-import '../../../../core/widgets/currency_display.dart';
 import '../../../../core/utils/currency_formatter.dart';
 import '../../domain/entities/group.dart';
 

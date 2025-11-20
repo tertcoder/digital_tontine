@@ -182,7 +182,7 @@ class _LoanRequestScreenState extends State<LoanRequestScreen> {
                     ),
                     const SizedBox(height: 8),
                     DropdownButtonFormField<String>(
-                      value: _selectedGroup,
+                      initialValue: _selectedGroup,
                       decoration: InputDecoration(
                         prefixIcon: const Icon(Icons.group),
                         border: OutlineInputBorder(
@@ -285,7 +285,7 @@ class _LoanRequestScreenState extends State<LoanRequestScreen> {
                     ),
                     const SizedBox(height: 8),
                     DropdownButtonFormField<String>(
-                      value: _selectedPurpose,
+                      initialValue: _selectedPurpose,
                       decoration: InputDecoration(
                         prefixIcon: const Icon(Icons.description),
                         border: OutlineInputBorder(
@@ -334,7 +334,7 @@ class _LoanRequestScreenState extends State<LoanRequestScreen> {
                     ),
                     const SizedBox(height: 8),
                     DropdownButtonFormField<int>(
-                      value: _repaymentPeriod,
+                      initialValue: _repaymentPeriod,
                       decoration: InputDecoration(
                         prefixIcon: const Icon(Icons.schedule),
                         border: OutlineInputBorder(
@@ -381,7 +381,7 @@ class _LoanRequestScreenState extends State<LoanRequestScreen> {
                       ),
                       _SummaryRow(
                         label: 'Interest Rate:',
-                        value: '${_selectedGroupInterestRate}%',
+                        value: '$_selectedGroupInterestRate%',
                       ),
                       _SummaryRow(
                         label: 'Repayment Period:',

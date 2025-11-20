@@ -1,13 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/widgets/custom_button.dart';
 import '../../../../core/widgets/custom_text_field.dart';
-import '../../../../core/widgets/currency_display.dart';
 import '../../../../core/utils/currency_formatter.dart';
-import '../../../../core/utils/validators.dart';
 import '../../domain/entities/loan.dart';
-import '../bloc/loans_bloc.dart';
 
 class RepaymentScreen extends StatefulWidget {
   final Loan loan;

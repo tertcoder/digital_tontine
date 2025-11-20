@@ -3,7 +3,6 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/widgets/loading_indicator.dart';
 import '../../../../core/widgets/empty_state.dart';
-import '../../../../core/widgets/custom_button.dart';
 import '../bloc/groups_bloc.dart';
 import '../widgets/group_card.dart';
 import 'create_group_screen.dart';

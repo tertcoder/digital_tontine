@@ -1,7 +1,9 @@
 class ApiConfig {
   // static const String baseUrl = 'http://localhost:3000/api';
-  static const String baseUrl =
+  static const String localUrl =
       'http://10.192.62.126:3000/api'; // ip addr show | grep -E "inet.*192\.|inet.*10\.|inet.*172\." | grep -v 127.0.0.1
+  static const String onlineUrl =
+      'https://digital-tontine-backend.onrender.com/api';
 
   /// Option 1: Simple command
   /// hostname -I
@@ -13,32 +15,32 @@ class ApiConfig {
   /// ifconfig | grep "inet " | grep -v 127.0.0.1
 
   // Auth endpoints
-  static const String login = '$baseUrl/auth/login';
-  static const String register = '$baseUrl/auth/register';
-  static const String profile = '$baseUrl/auth/profile';
-  static const String changePassword = '$baseUrl/auth/change-password';
+  static const String login = '$onlineUrl/auth/login';
+  static const String register = '$onlineUrl/auth/register';
+  static const String profile = '$onlineUrl/auth/profile';
+  static const String changePassword = '$onlineUrl/auth/change-password';
 
   // Groups endpoints
-  static const String groups = '$baseUrl/groups';
-  static String groupById(String id) => '$baseUrl/groups/$id';
-  static String groupMembers(String id) => '$baseUrl/groups/$id/members';
+  static const String groups = '$onlineUrl/groups';
+  static String groupById(String id) => '$onlineUrl/groups/$id';
+  static String groupMembers(String id) => '$onlineUrl/groups/$id/members';
   static String removeMember(String groupId, String memberId) =>
-      '$baseUrl/groups/$groupId/members/$memberId';
+      '$onlineUrl/groups/$groupId/members/$memberId';
   static String groupContributions(String id) =>
-      '$baseUrl/groups/$id/contributions';
+      '$onlineUrl/groups/$id/contributions';
 
   // Contributions endpoints
-  static const String contributions = '$baseUrl/contributions';
-  static const String contributionsSummary = '$baseUrl/contributions/summary';
+  static const String contributions = '$onlineUrl/contributions';
+  static const String contributionsSummary = '$onlineUrl/contributions/summary';
   static String contributionStatus(String id) =>
-      '$baseUrl/contributions/$id/status';
+      '$onlineUrl/contributions/$id/status';
 
   // Loans endpoints
-  static const String loans = '$baseUrl/loans';
-  static const String pendingLoans = '$baseUrl/loans/pending';
-  static String loanById(String id) => '$baseUrl/loans/$id';
-  static String approveLoan(String id) => '$baseUrl/loans/$id/approve';
-  static String loanRepayments(String id) => '$baseUrl/loans/$id/repayments';
+  static const String loans = '$onlineUrl/loans';
+  static const String pendingLoans = '$onlineUrl/loans/pending';
+  static String loanById(String id) => '$onlineUrl/loans/$id';
+  static String approveLoan(String id) => '$onlineUrl/loans/$id/approve';
+  static String loanRepayments(String id) => '$onlineUrl/loans/$id/repayments';
 
   // Request timeouts
   static const Duration connectTimeout = Duration(seconds: 30);

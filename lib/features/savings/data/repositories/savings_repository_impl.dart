@@ -63,5 +63,5 @@ class SavingsRepositoryImpl implements SavingsRepository {
 }
 
 class SavingsFailure extends Failure {
-  SavingsFailure(String message) : super(message);
+  const SavingsFailure(super.message);
 }

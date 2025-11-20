@@ -81,5 +81,5 @@ class AuthRepositoryImpl implements AuthRepository {
 }
 
 class AuthFailure extends Failure {
-  AuthFailure(String message) : super(message);
+  const AuthFailure(super.message);
 }
