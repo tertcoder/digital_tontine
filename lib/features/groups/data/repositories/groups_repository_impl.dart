@@ -6,7 +6,6 @@ import '../../domain/entities/member.dart';
 import '../../domain/repositories/groups_repository.dart';
 import '../datasources/groups_remote_datasource.dart';
 import '../models/group_model.dart';
-import '../models/member_model.dart';
 
 class GroupsRepositoryImpl implements GroupsRepository {
   final GroupsRemoteDataSource remoteDataSource;
@@ -91,10 +90,7 @@ class GroupsRepositoryImpl implements GroupsRepository {
   Future<Either<Failure, Member>> addMember(Member member) async {
     try {
       final addedMember = await remoteDataSource.addMember(
-        member.groupId, 
-        member.email, 
-        member.phone
-      );
+          member.groupId, member.email, member.phone);
       return Right(addedMember);
     } on ServerException catch (e) {
       return Left(GroupsFailure(e.message));

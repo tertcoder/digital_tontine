@@ -1,11 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/widgets/custom_button.dart';
 import '../../../../core/widgets/custom_text_field.dart';
 import '../../../../core/utils/validators.dart';
 import '../../domain/entities/group.dart';
-import '../bloc/groups_bloc.dart';
 
 class EditGroupScreen extends StatefulWidget {
   final Group group;
@@ -32,7 +30,8 @@ class _EditGroupScreenState extends State<EditGroupScreen> {
   void initState() {
     super.initState();
     _nameController = TextEditingController(text: widget.group.name);
-    _descriptionController = TextEditingController(text: widget.group.description);
+    _descriptionController =
+        TextEditingController(text: widget.group.description);
     _contributionAmountController = TextEditingController(
       text: widget.group.contributionAmount.toStringAsFixed(0),
     );
@@ -106,7 +105,7 @@ class _EditGroupScreenState extends State<EditGroupScreen> {
                 ),
               ),
               const SizedBox(height: 16),
-              
+
               CustomTextField(
                 controller: _nameController,
                 label: 'Group Name',
